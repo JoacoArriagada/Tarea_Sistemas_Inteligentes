@@ -1,0 +1,9 @@
+markitdown[pdf]==0.1.6
+sentence-transformers==5.4.1
+scikit-learn>=1.5.0,<2.0.0
+matplotlib-venn==1.1.2
+matplotlib>=3.8.0,<4.0.0
+numpy>=1.24.0,<2.0.0
+python-dotenv==1.2.2
+python-magic==0.4.27
+google-generativeai==0.8.4
